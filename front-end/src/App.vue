@@ -9,7 +9,7 @@
           </svg>
           <h1 class="app-name">协作白板</h1>
         </div>
-        <p class="app-description">实时协作的数字化白板解决方案——By面灵气酱</p>
+        <p class="app-description">实时协作的数字化白板解决方案——By星薇Star</p>
 
         <div class="input-group">
           <el-input
@@ -210,7 +210,7 @@
               @click="goToChatPage">
             答疑解惑
           </el-button>
-          <span style="margin-left:14px">By面灵气酱</span>
+          <span style="margin-left:14px">By星薇Star</span>
         </div>
       </div>
 
